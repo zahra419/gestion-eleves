@@ -1,0 +1,22 @@
+<div class="form-container">
+  <form #form="ngForm" class="form" (ngSubmit)="onSubmit(form)">
+    <h2>Ajouter un élève</h2>
+    <label for="nom">Nom
+      <input name="nom" ngModel placeholder="Nom" />
+    </label>
+    
+    <label for="prenom">Prénom
+      <input name="prenom" ngModel placeholder="Prénom" />
+    </label>
+    
+    <label for="age">Age
+      <input name="age" type="number" ngModel placeholder="Âge" />
+    </label>
+    
+    <label for="classe">Classe
+      <input name="classe" ngModel placeholder="Classe" />
+    </label>
+    
+    <button type="submit">Submit</button>
+  </form>
+</div>

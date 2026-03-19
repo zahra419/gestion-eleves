@@ -1,0 +1,6 @@
+<div class="eleves-container">
+  <div *ngFor="let eleve of eleves" class="eleve-card" (click)="showDetail(eleve.id)">
+    <h4>{{ eleve.id }} - {{ eleve.nom }} {{ eleve.prenom }}</h4>
+    <small>{{ eleve.classe }}</small>
+  </div>
+</div>

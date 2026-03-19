@@ -1,0 +1,46 @@
+/* center the card */
+.details-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+/* main card */
+.details-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* name */
+.details-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* info rows */
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f1f5f9;
+}
+
+/* labels */
+.info span {
+  font-weight: 600;
+  color: #555;
+}
+
+/* values */
+.info p {
+  margin: 0;
+  color: #111;
+}
